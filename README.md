@@ -1,6 +1,6 @@
 # HATS
 ![overview_model](figs/HATS.PNG)
-This repository contains source codes of HATS, A Hierarchical Graph Attention Network for Stock Movement Prediction. As we conducted experiments on two different tasks, node classification and graph classification, we provide two different version of codes for each tasks. Please refer to our paper [HATS: A Hierarchical Graph Attention Network for Stock Movement Prediction](https://arxiv.org/abs/1908.07999) for further details.
+A Hierarchical Graph Attention Network for Stock Movement Prediction. Conducted experiments on two different tasks, node classification and graph classification, we provide two different version of codes for each tasks. Please refer to paper [HATS: A Hierarchical Graph Attention Network for Stock Movement Prediction](https://arxiv.org/abs/1908.07999) for further details.
 
 ## Requirements
 Numpy 1.15.1 <br/>
